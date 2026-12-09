@@ -30,3 +30,6 @@ Thumbs.db
 # File arsip dan database lokal
 *.zip
 *.sql
+
+# Laravel generated view cache
+/storage/framework/views/*.php
