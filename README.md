@@ -1,59 +1,153 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# SADAYA
+### Sarana Donasi dan Informasi Masyarakat
 
-## About Laravel
+SADAYA merupakan aplikasi berbasis website yang dikembangkan untuk mendukung pengelolaan donasi sosial dan penyampaian informasi masyarakat secara digital.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Aplikasi ini merupakan pengembangan dari Masyarakat Peduli (MPSI) yang berfokus pada pengelolaan dana sosial, transparansi donasi, informasi kegiatan, serta keterlibatan masyarakat dalam kegiatan sosial.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Tujuan Pengembangan
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- Mempermudah pengelolaan dan pencatatan donasi masyarakat.
+- Meningkatkan transparansi pengelolaan dana sosial.
+- Menyediakan informasi kegiatan dan program sosial.
+- Memfasilitasi partisipasi masyarakat melalui program keanggotaan dan donasi.
+- Mendukung pengelolaan informasi secara terintegrasi.
 
-## Learning Laravel
+## Fitur Utama
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+- **Manajemen Kampanye:** Pengelolaan program dan penggalangan dana sosial.
+- **Manajemen Donasi:** Pencatatan dan pengelolaan data donasi.
+- **Transparansi Dana:** Pengelolaan informasi penyaluran dan pencairan dana.
+- **Keanggotaan:** Pengelolaan data keanggotaan masyarakat.
+- **Berita dan Informasi:** Publikasi artikel, berita, dan komentar.
+- **Galeri:** Dokumentasi kegiatan sosial.
+- **Struktur Organisasi:** Informasi pengurus dan organisasi.
+- **Dashboard Admin:** Pengelolaan data dan konten aplikasi.
+- **Integrasi Pendukung:** Dukungan Midtrans dan Google OAuth sesuai konfigurasi aplikasi.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Teknologi yang Digunakan
 
-## Laravel Sponsors
+| Teknologi | Keterangan |
+|---|---|
+| PHP 8.2+ | Bahasa pemrograman |
+| Laravel 12 | Backend framework |
+| MySQL | Database |
+| Filament 5 | Administrasi dan dashboard |
+| Tailwind CSS | Styling antarmuka |
+| JavaScript | Interaktivitas |
+| Vite | Asset bundling |
+| Midtrans | Integrasi pembayaran |
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Persyaratan Sistem
 
-### Premium Partners
+- PHP versi 8.2 atau lebih baru.
+- Composer.
+- MySQL atau MariaDB.
+- Node.js dan NPM.
+- Git.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## Instalasi Project
 
-## Contributing
+### 1. Clone Repository
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```bash
+git clone https://github.com/Syahci-cyb/SADAYA.git
+cd SADAYA
+```
 
-## Code of Conduct
+### 2. Install Dependency
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```bash
+composer install
+npm install
+```
 
-## Security Vulnerabilities
+### 3. Konfigurasi Environment
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Salin file konfigurasi:
 
-## License
+```bash
+cp .env.example .env
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Atur konfigurasi database pada file `.env` sesuai lingkungan lokal.
+
+### 4. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 5. Migrasi Database
+
+```bash
+php artisan migrate --seed
+```
+
+### 6. Build Asset
+
+```bash
+npm run build
+```
+
+### 7. Jalankan Aplikasi
+
+```bash
+php artisan serve
+```
+
+Aplikasi dapat diakses melalui:
+
+`http://127.0.0.1:8000`
+
+## Struktur Project
+
+```text
+SADAYA/
+├── app/
+├── bootstrap/
+├── config/
+├── database/
+│   ├── factories/
+│   ├── migrations/
+│   └── seeders/
+├── public/
+├── resources/
+├── routes/
+├── storage/
+├── tests/
+├── .env.example
+├── artisan
+├── composer.json
+├── package.json
+└── README.md
+```
+
+## Repository
+
+Source code project SADAYA tersedia di GitHub:
+
+https://github.com/Syahci-cyb/SADAYA
+
+## Pengembang
+
+**Teguh Firmansyah**
+
+Project Sistem Informasi Masyarakat Peduli (MPSI).
+
+---
+
+*Dikembangkan sebagai bagian dari pengembangan sistem informasi berbasis teknologi untuk mendukung pengelolaan dan transparansi kegiatan sosial masyarakat.*
+
+
+
+
+
+
+
+
+
+
+
+
