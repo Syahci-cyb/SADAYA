@@ -1,0 +1,7 @@
+# Cron untuk memproses antrian job Laravel (MPS Indonesia)
+# Cocok untuk shared hosting (cPanel) yang tidak punya Supervisor.
+# Tambahkan sebagai CRON JOB, jalankan dapat tiap 1 menit:
+#   * * * * * php /home/USERNAME/public_html/artisan queue:work --once --sleep=3 --tries=3 --timeout=60 >/dev/null 2>&1
+
+# Ganti path di bawah dengan path absolut artisan di hosting.
+* * * * * php /home/syahlia/WEBSITE/app/artisan queue:work --once --sleep=3 --tries=3 --timeout=60 >> /dev/null 2>&1

@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /dashboard
+Disallow: /gba-mpsi
+Disallow: /profile
+Disallow: /backend
+
+Sitemap: https://masyarakatpeduli.com/sitemap.xml
